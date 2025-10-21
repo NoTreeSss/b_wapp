@@ -7,9 +7,9 @@ const PORT = process.env.PORT || 3000;
 app.use(express.json());
 
 const config = {
-    accessToken: 'EAAUO5XmZCuY4BPnea3KRuKtKapmjFICoY0yZBhw2qhKmK9RdnfpQqTunoBpRN8hmQFD1UzWKGyxPZBiSXNUQz9QRZBIfaGGXNZA1Q7YJsVYPhSH2RaFxbd9c2QKBESvg6kwJZARAm5uZAZAICBGWBkZB4EovyBrrQSmosd0ALtHZCDljulyCYsQzN1C8KZA9mVli7cyswZDZD',
-    phoneNumberId: '755018967704858',
-    verifyToken: 'test123'
+    accessToken: process.env.WHATSAPP_ACCESS_TOKEN,
+    phoneNumberId: process.env.WHATSAPP_PHONE_NUMBER_ID,
+    verifyToken: process.env.VERIFY_TOKEN || 'test123'
 };
 
 const userFirstMessage = new Map();
